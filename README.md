@@ -2,6 +2,19 @@ SUZERAIN 4.0 - TRADUCTION FRANÇAISE
 Sordland, Rizia, The Neutral Lens et les menus
 
 ==================================================================
+TOUT D'ABORD UN GRAND MERCI !
+==================================================================
+Un immense merci à Barbecuecitron et à tous ceux qui ont contribué
+au "Suzerain French Translation Mod" :
+https://github.com/Barbecuecitron/Suzerain-French-Translation-Mod
+
+C'est leur travail, la toute première traduction française de
+Suzerain, qui a servi de base à celle-ci. Les textes de Sordland et
+de Rizia viennent en grande partie de leur mod. Sans eux, cette
+traduction n'existerait pas. Allez voir leur projet et laissez-leur
+une étoile sur GitHub !
+
+==================================================================
 IL TE FAUT
 ==================================================================
 - Windows, et Suzerain version 4.0 sur Steam.
